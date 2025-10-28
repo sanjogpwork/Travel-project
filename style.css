@@ -1,0 +1,209 @@
+/* ======= General Reset ======= */
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: #111;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #0d6efd;
+}
+
+/* ======= Navbar ======= */
+.navbar {
+  padding: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand b {
+  color: #0d6efd;
+  font-size: 1.25rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #555 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+  transform: translateY(-1px);
+}
+
+/* ======= Hero Section ======= */
+.bg-dark {
+  background-color: #0d1b2a !important;
+}
+
+section.container-fluid.bg-dark {
+  background: linear-gradient(135deg, #0d1b2a 40%, #1b263b 100%);
+}
+
+section .btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+}
+
+section .btn-primary:hover {
+  background-color: #0b5ed7;
+  transform: scale(1.05);
+}
+
+section h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+}
+
+section p {
+  color: #ddd;
+  font-size: 1rem;
+}
+
+section img {
+  transition: all 0.3s ease;
+}
+
+section img:hover {
+  transform: scale(1.02);
+}
+
+/* ======= Availability Form ======= */
+fieldset {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  border-radius: 10px;
+}
+
+legend {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0d6efd;
+  padding: 0 5px;
+}
+
+input.form-control {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+}
+
+/* ======= Featured Hotels / Cards ======= */
+section.container img.img-fluid {
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+section.container img.img-fluid:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ======= The Best Holidays ======= */
+section h1 {
+  color: #0d1b2a;
+  font-weight: 700;
+}
+
+section p {
+  color: #666;
+}
+
+section h5 {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* ======= Partners Section ======= */
+section.container img.img-fluid {
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+section.container img.img-fluid:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* ======= Testimonials ======= */
+section.container h4 {
+  font-style: italic;
+  color: #333;
+}
+
+section.container h6 {
+  color: #0d6efd;
+}
+
+/* ======= Footer ======= */
+footer {
+  background-color: #0d1b2a;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+footer b {
+  color: #0d6efd;
+  font-size: 1.2rem;
+}
+
+footer h5 {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+footer ul li {
+  margin-bottom: 0.4rem;
+  transition: color 0.3s ease;
+}
+
+footer ul li:hover {
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+footer hr {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ======= Responsive Tweaks ======= */
+@media (max-width: 991px) {
+  section h1 {
+    font-size: 2rem;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    gap: 1rem;
+  }
+
+  footer .row {
+    text-align: center;
+  }
+}

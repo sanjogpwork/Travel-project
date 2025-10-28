@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="flight.png"
+            alt="logo"
+            width="50"
+            height="40"
+            class="me-2"
+          />
+          <b>Booking</b>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <div class="navbar-nav align-items-center gap-3">
+            <a class="nav-link" href="#"
+              ><img src="hotel.png" alt="" /> Hotel</a
+            >
+            <a class="nav-link" href="#"
+              ><img src="plane.png" alt="" /> Flight</a
+            >
+            <a class="nav-link" href="#"><img src="tour.png" alt="" /> Tour</a>
+            <a class="nav-link" href="#"><img src="car.png" alt="" /> Cab</a>
+            <a class="nav-link" href="#"
+              ><img src="notification.png" alt=""
+            /></a>
+            <a class="nav-link" href="#"><img src="girl.png" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container-fluid bg-dark text-white py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Text -->
+          <div class="col-lg-6 col-md-12">
+            <h1 class="fw-bold mb-3">Find the top Hotels nearby.</h1>
+            <p>
+              We bring you not only a stay option, but an experience in your
+              budget to enjoy the luxury.
+            </p>
+            <button class="btn btn-primary mt-2">Discover Now</button>
+            <a href="#" class="text-white ms-3">
+              <img src="video.png" alt="" class="me-2" />Watch your Story
+            </a>
+
+            <!-- Availability Form -->
+            <div class="mt-5 bg-light text-dark p-3 rounded">
+              <h4>Check Availability</h4>
+              <div class="row g-3 mt-2">
+                <div class="col-md-4">
+                  <fieldset>
+                    <legend>Location</legend>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Select location"
+                    />
+                  </fieldset>
+                </div>
+                <div class="col-md-4">
+                  <fieldset>
+                    <legend>Check in - out</legend>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="19 Sep - 28 Sep"
+                    />
+                  </fieldset>
+                </div>
+                <div class="col-md-4">
+                  <fieldset>
+                    <legend>Guests & Rooms</legend>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="2 guests 1 room"
+                    />
+                  </fieldset>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6 text-center mt-4 mt-lg-0">
+            <img
+              src="nick-fewings-AJ9zGNcv_X8-unsplash.jpg"
+              alt="Hotel Image"
+              class="img-fluid rounded"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="container py-5">
+      <div class="row text-center g-4">
+        <div class="col-lg-4 col-md-12">
+          <img src="div.card.png" alt="" class="img-fluid rounded" />
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <img src="girlboy.png" alt="" class="img-fluid rounded" />
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <img src="booking.png" alt="" class="img-fluid rounded" />
+        </div>
+      </div>
+    </section>
+
+    <!-- The Best Holidays -->
+    <section class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 col-md-12">
+          <img src="forth.png" alt="" class="img-fluid rounded" />
+        </div>
+
+        <div class="col-lg-6 col-md-12">
+          <h1>The Best Holidays Start Here!</h1>
+          <p>
+            Book your hotel with us and don't forget to grab an awesome hotel
+            deal to save massive on your stay.
+          </p>
+
+          <div class="row g-4">
+            <div class="col-6">
+              <img src="food.png" alt="" class="img-fluid" />
+              <h5 class="mt-2">Quality Food</h5>
+              <p>Departure defective arranging rapturous did.</p>
+            </div>
+            <div class="col-6">
+              <img src="service.png" alt="" class="img-fluid" />
+              <h5 class="mt-2">Quick Services</h5>
+              <p>Supposing so be resolving breakfast am or perfectly.</p>
+            </div>
+            <div class="col-6">
+              <img src="security.png" alt="" class="img-fluid" />
+              <h5 class="mt-2">High Security</h5>
+              <p>Arranging rapturous did believe him all had supported.</p>
+            </div>
+            <div class="col-6">
+              <img src="alert.png" alt="" class="img-fluid" />
+              <h5 class="mt-2">24 Hours Alert</h5>
+              <p>Rapturous did believe him all had supported.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Hotels -->
+    <section class="container py-5">
+      <h1 class="text-center mb-4">Featured Hotels</h1>
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3">
+          <img src="fh1.png" alt="" class="img-fluid rounded" />
+          <h6 class="pt-2">Baga Comfort</h6>
+          <p>$455 / starting at</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="fh2.png" alt="" class="img-fluid rounded" />
+          <h6 class="pt-2">New Apollo Hotel</h6>
+          <p>$585 / starting at</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="fh3.png" alt="" class="img-fluid rounded" />
+          <h6 class="pt-2">New Age Hotel</h6>
+          <p>$385 / starting at</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="fh4.png" alt="" class="img-fluid rounded" />
+          <h6 class="pt-2">Helios Beach Resort</h6>
+          <p>$665 / starting at <img src="star.png" alt="" /></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="container py-5">
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-2">
+          <img src="product.png" class="img-fluid" alt="" />
+        </div>
+        <div class="col-6 col-md-2">
+          <img src="pinpoint.png" class="img-fluid" alt="" />
+        </div>
+        <div class="col-6 col-md-2">
+          <img src="wonder.png" class="img-fluid" alt="" />
+        </div>
+        <div class="col-6 col-md-2">
+          <img src="viyage.png" class="img-fluid" alt="" />
+        </div>
+        <div class="col-6 col-md-2">
+          <img src="wayfare.png" class="img-fluid" alt="" />
+        </div>
+        <div class="col-6 col-md-2">
+          <img src="traunt.png" class="img-fluid" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <img src="headman.png" alt="" class="img-fluid rounded" />
+        </div>
+        <div class="col-lg-7">
+          <h4 class="fw-lighter">
+            Moonlight newspaper up its enjoyment agreeable depending. Timed
+            voice share led him to widen noisy young.
+          </h4>
+          <img src="starlist.png" alt="" class="mt-3" />
+          <h6 class="pt-1">Billy Vasquez</h6>
+          <p>CEO of Apple</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <img src="flight.png" width="50" height="40" alt="" />
+            <b>Booking</b>
+            <p class="mt-2">
+              Departure defective arranging rapturous did believe him all had
+              supported.
+            </p>
+            <p><img src="phonee.png" alt="" /> +1234 568 963</p>
+            <p><img src="emailee.png" alt="" /> example@gmail.com</p>
+          </div>
+
+          <div class="col-lg-2">
+            <h5>Pages</h5>
+            <ul class="list-unstyled">
+              <li>About us</li>
+              <li>Contact us</li>
+              <li>News & Blog</li>
+              <li>Meet a team</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2">
+            <h5>Links</h5>
+            <ul class="list-unstyled">
+              <li>Sign up</li>
+              <li>Sign in</li>
+              <li>Privacy Policy</li>
+              <li>Terms</li>
+              <li>Cookie</li>
+              <li>Support</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2">
+            <h5>Global Sites</h5>
+            <ul class="list-unstyled">
+              <li>India</li>
+              <li>California</li>
+              <li>Indonesia</li>
+              <li>Canada</li>
+              <li>Malaysia</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2">
+            <h5>Booking</h5>
+            <ul class="list-unstyled">
+              <li><img src="hotel.png" alt="" /> Hotel</li>
+              <li><img src="plane.png" alt="" /> Flight</li>
+              <li><img src="tour.png" alt="" /> Tour</li>
+              <li><img src="car.png" alt="" /> Cabs</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="mt-4" />
+        <p class="text-center small mb-0">
+          © 2025 Booking. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- Availability Modal -->
+    <div
+      class="modal fade"
+      id="availabilityModal"
+      tabindex="-1"
+      aria-labelledby="availabilityModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="availabilityModalLabel">
+              Check Availability
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p id="availabilityMessage"></p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      // Handle Check Availability Button
+      const formContainer = document.querySelector(".bg-light");
+      const modal = new bootstrap.Modal(
+        document.getElementById("availabilityModal")
+      );
+      const message = document.getElementById("availabilityMessage");
+
+      // Add a button to trigger the check
+      const checkBtn = document.createElement("button");
+      checkBtn.className = "btn btn-primary mt-3 w-100";
+      checkBtn.textContent = "Check Availability";
+      formContainer.appendChild(checkBtn);
+
+      checkBtn.addEventListener("click", () => {
+        const location =
+          formContainer.querySelectorAll("input")[0].value || "Not specified";
+        const date =
+          formContainer.querySelectorAll("input")[1].value || "Not specified";
+        const guests =
+          formContainer.querySelectorAll("input")[2].value || "Not specified";
+
+        message.innerHTML = `
+      <strong>Location:</strong> ${location}<br>
+      <strong>Date:</strong> ${date}<br>
+      <strong>Guests & Rooms:</strong> ${guests}<br><br>
+      ✅ Thank you! We’ll show you the best available options.
+    `;
+
+        modal.show();
+      });
+    </script>
+  </body>
+</html>
